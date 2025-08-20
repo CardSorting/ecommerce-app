@@ -321,7 +321,7 @@ const addToCart = async (product: Product) => {
 }
 
 const debouncedSearch = (() => {
-  let timeout: number
+  let timeout: ReturnType<typeof setTimeout>
   return () => {
     clearTimeout(timeout)
     timeout = setTimeout(() => {
